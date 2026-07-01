@@ -1,0 +1,6 @@
+The Part 1 website you’re requesting is a substantial project (multiple
+HTML, CSS, JavaScript files and assets). It can’t be produced as a
+complete working download in a single chat turn.
+
+Planned contents: - Home page - Login page - Sign-up page - User
+dashboard - Admin dashboard - CSS files - JavaScript files - Assets

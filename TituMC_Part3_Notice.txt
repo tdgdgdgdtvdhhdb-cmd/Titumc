@@ -1,0 +1,5 @@
+TituMC Website - Part 3
+
+Features: - User Management - Password Reset (demo) - Live Minecraft
+Server Status - Dashboard Charts - Announcements - Final UI Polish -
+Admin can edit supported settings and content.

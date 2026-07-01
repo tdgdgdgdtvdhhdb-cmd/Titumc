@@ -1,0 +1,6 @@
+TituMC Website - Part 2
+
+Features: - News Editor - Events/Meetings Manager - Server Settings -
+Discord Settings - Logo & Banner Editor
+
+The admin will be able to edit these features in the demo website.
